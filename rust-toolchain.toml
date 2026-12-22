@@ -1,3 +1,5 @@
 [toolchain]
 channel = "1.100.0"
 components = ["clippy", "rustfmt"]
+# the firmware target `just lint` and `just test` build for
+targets = ["thumbv8m.main-none-eabihf"]
